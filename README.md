@@ -1,27 +1,52 @@
 # StudySpace
 
-StudySpace is a simple student-focused web project designed to bring learning, planning, coding practice, and personal development into one place.
+StudySpace is a student-focused learning website designed to bring useful learning resources and study-related features together in one place.
 
-## Features
+## About the Project
 
-- Learning resources
-- Study timetable
-- Coding practice
-- Personal development
+The project started as a basic HTML and CSS website and has gradually evolved into an interactive web project using JavaScript.
 
-## Built With
+The goal is to create a clean, simple, and useful learning space for students.
 
-- HTML
-- CSS
+## Technologies Used
 
-## Project Status
+- HTML5
+- CSS3
+- JavaScript
 
-Currently building and improving the frontend interface.
+## Current Features
 
-## Purpose
+- Responsive navigation structure
+- Clean and organized homepage
+- Interactive header button
+- JavaScript-powered popup message
+- Interactive close button
+- Hover effects and button animations
+- Structured resource section
+- Student-focused website design
 
-StudySpace is a learning project created to practice frontend development while building something useful for students.
+## JavaScript Features
 
----
+JavaScript has been introduced to make the website interactive.
 
-© 2026 StudySpace
+Current JavaScript concepts used in the project include:
+
+- Variables using `const`
+- DOM element selection
+- Functions
+- Function parameters
+- Return values
+- Event listeners
+- DOM manipulation
+- Button click interactions
+
+## Project Structure
+
+```text
+StudySpace/
+├── index.html
+├── style.css
+├── script.js
+├── pages/
+└── assets/
+    └── images/

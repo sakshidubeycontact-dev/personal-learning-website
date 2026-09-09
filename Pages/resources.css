@@ -1,0 +1,43 @@
+.page-intro {
+    text-align: center;
+    margin: 50px 30px 35px 30px;
+}
+
+.page-intro h1 {
+    font-size: 36px;
+    margin: 0 0 12px 0;
+}
+
+.page-intro p {
+    font-size: 17px;
+    color: #666;
+    margin: 0;
+}
+.resource-section {
+    background-color: white;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.resource-section h2 {
+    font-size: 24px;
+    margin: 0 0 18px 0;
+}
+.resource-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.resource-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+.resource-list img {
+    width: 147px;
+    height: 97px;
+    object-fit: cover;
+    border-radius: 10px;
+}
